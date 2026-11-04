@@ -1,6 +1,6 @@
 # Hola, soy Henry Roncancio 👋
 
-**Ingeniero Electrónico y Magíster en Ingeniería Mecánica (Robótica) | Arquitecto de sistemas de IA | Especialista en Sistemas Autónomos (ROS 2) e Ingeniería de Agentes**
+**Ingeniero Electrónico y Magíster en Ingeniería Mecánica | Arquitecto de sistemas de IA | Especialista en Sistemas Autónomos (ROS 2) e Ingeniería de Agentes**
 
 > Mi interés principal actual de investigación es **Embodied AI**: sistemas donde percepción, aprendizaje y acción se integran en robots que interactúan con el mundo físico. Diseño y opero arquitecturas de agentes de IA para procesos académicos y de negocio, con reglas de negocio, trazabilidad, revisión humana y gobierno del dato.
 
