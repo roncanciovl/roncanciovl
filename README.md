@@ -8,6 +8,8 @@
 - **Robótica & Embodied AI (IA corporizada):** Ecosistema ROS 2 (Jazzy), MoveIt 2, Nav2 y fusión de sensores multimodales (RGB-D, LiDAR, tacto). Experiencia en integración de percepción, modelos de IA y control de manipuladores colaborativos como Kinova Gen3.
 - **Procesamiento Semántico & Edge AI:** Diseño de pipelines para dotar a los robots de comprensión contextual. Opero un espectro que va desde modelos fundacionales multimodales en la nube (Gemini-Robotics) hasta redes neuronales cuantizadas para inferencia local con latencia crítica (Edge-AI).
 - **Ingeniería de Agentes de IA:** Diseño y operación de sistemas multiagente y flujos basados en LLM, con orquestación por grafos de estado, control de acceso, trazabilidad y aprobación humana.
+- **Orquestación de IA:** Definición de qué puede hacer cada agente, qué necesita aprobación de una persona y cómo queda registrado.
+- **Gobernanza de IA:** Diseño y operación de los controles de Red Profesional, producto propio: reglas para los agentes, aprobación humana, evidencia trazable y privacidad de los datos.
 - **Arquitectura y Gobierno del Dato:** Diseño de arquitecturas de software asistidas por IA, con criterios de verificación, reglas de negocio y despliegues que preservan los datos reservados.
 
 ## 🔭 Proyectos Destacados y Experimentos
